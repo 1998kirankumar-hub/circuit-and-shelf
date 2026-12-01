@@ -1,12 +1,61 @@
 {
-  "updatedAt": "2026-11-30T23:42:39.263Z",
+  "updatedAt": "2026-12-01T12:16:15.611Z",
   "items": [
     {
-      "title": "Apple's Spotlight can do a lot more than just search for apps",
-      "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+      "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
+      "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-11-30T23:30:00.000Z"
+      "publishedAt": "2026-12-01T11:34:32.000Z"
+    },
+    {
+      "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+      "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-01T10:37:21.000Z"
+    },
+    {
+      "title": "Oxford's shortlist for word of the year is as bleak as you'd expect",
+      "url": "https://www.engadget.com/2331893/oxfords-shortlist-for-word-of-the-year-is-as-bleak-as-youd-expect/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-01T09:35:07.000Z"
+    },
+    {
+      "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
+      "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-01T04:30:00.000Z"
+    },
+    {
+      "title": "Google Authenticator update crashes on iOS, while new Translate icon rolls out",
+      "url": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-01T04:12:05.000Z"
+    },
+    {
+      "title": "What’s new in Android’s November 2026 Google System Updates [U]",
+      "url": "https://9to5google.com/2026/11/30/november-2026-google-system-updates/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-01T01:55:00.000Z"
+    },
+    {
+      "title": "You could add hours to your MacBook's battery life with a browser switch",
+      "url": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-01T01:30:00.000Z"
+    },
+    {
+      "title": "8 Useful Chrome 157 Features For Googlebook You Should Know About",
+      "url": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-01T00:30:00.000Z"
     },
     {
       "title": "Find a Place for 17,437 Items in Bunker Tidy Up",
@@ -23,13 +72,6 @@
       "publishedAt": "2026-11-30T23:29:26.000Z"
     },
     {
-      "title": "When are solar panels worth the investment in your home?",
-      "url": "https://www.engadget.com/2328186/when-home-solar-panels-worth-investment/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T23:00:00.000Z"
-    },
-    {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
       "source": "Ars Technica",
@@ -42,48 +84,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-11-30T22:15:00.000Z"
-    },
-    {
-      "title": "These TVs are selling for less than half price this Cyber Monday, with up to $1,200 off",
-      "url": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T22:10:30.000Z"
-    },
-    {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T22:07:30.000Z"
-    },
-    {
-      "title": "Cursor has been officially Grok-ified",
-      "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T22:01:43.000Z"
-    },
-    {
-      "title": "These 8 Black Friday deals are still available, and I vouch for all of them",
-      "url": "https://9to5google.com/2026/11/30/these-8-black-friday-deals-are-still-available-and-i-vouch-for-all-of-them/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-11-30T21:55:37.000Z"
-    },
-    {
-      "title": "A spyware app was reportedly on the App Store for six months",
-      "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T21:42:31.000Z"
-    },
-    {
-      "title": "Apple launches its first (RED) products in three years",
-      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T21:27:12.000Z"
     }
   ]
 }
