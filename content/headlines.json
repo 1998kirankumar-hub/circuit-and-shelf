@@ -1,43 +1,50 @@
 {
-  "updatedAt": "2026-12-05T17:13:44.476Z",
+  "updatedAt": "2026-12-05T23:16:39.301Z",
   "items": [
     {
-      "title": "If Chrome's built-in password manager is no longer right for you, use these instead",
-      "url": "https://www.engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives/",
+      "title": "The pros and cons of overclocking your PC's GPU",
+      "url": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T17:00:00.000Z"
+      "publishedAt": "2026-12-05T23:00:00.000Z"
     },
     {
-      "title": "The charging mistakes that could ruin your laptop's battery life",
-      "url": "https://www.engadget.com/2326929/charging-mistakes-could-ruin-laptop-battery-life/",
+      "title": "Here's where Samsung's One UI still has room to improve",
+      "url": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T16:45:00.000Z"
+      "publishedAt": "2026-12-05T22:30:00.000Z"
     },
     {
-      "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
-      "url": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
+      "title": "15 iMessage settings you might want to disable",
+      "url": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T16:30:00.000Z"
+      "publishedAt": "2026-12-05T22:15:00.000Z"
     },
     {
-      "title": "The pros and cons of putting a case on your MacBook",
-      "url": "https://www.engadget.com/2331658/pros-cons-macbook-cases/",
+      "title": "External vs. internal antenna: Does it really matter which your router uses?",
+      "url": "https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T16:15:00.000Z"
+      "publishedAt": "2026-12-05T22:00:00.000Z"
     },
     {
-      "title": "Why it's important to regularly clean your PC",
-      "url": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
+      "title": "Android 17 lets you customize your phone's lock screen to your heart's desire – here's how",
+      "url": "https://www.engadget.com/2332186/android-17-phone-lock-screen-customization-guide/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T16:00:00.000Z"
+      "publishedAt": "2026-12-05T21:45:00.000Z"
     },
     {
-      "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-05T20:24:32.000Z"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "source": "Ars Technica",
       "category": "Technology",
@@ -77,13 +84,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-04T22:30:00.000Z"
-    },
-    {
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T22:14:15.000Z"
     }
   ]
 }
