@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-06T04:00:27.898Z",
+  "updatedAt": "2026-12-06T13:30:03.760Z",
   "items": [
+    {
+      "title": "11 iOS features that will help you get the most out of your iPhone",
+      "url": "https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T13:15:00.000Z"
+    },
+    {
+      "title": "How to use portable solar panels to charge your laptop and other devices",
+      "url": "https://www.engadget.com/2333012/how-to-charge-laptop-devices-with-portable-solar-panels/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T13:15:00.000Z"
+    },
+    {
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T12:15:42.000Z"
+    },
     {
       "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
       "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
@@ -28,20 +49,6 @@
       "source": "Engadget",
       "category": "Technology",
       "publishedAt": "2026-12-06T00:45:00.000Z"
-    },
-    {
-      "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
-      "url": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-06T00:30:00.000Z"
-    },
-    {
-      "title": "10 fun tiny gadgets you've probably never heard of",
-      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-06T00:15:00.000Z"
     },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -77,13 +84,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-04T22:55:00.000Z"
-    },
-    {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-04T22:52:03.000Z"
     }
   ]
 }
