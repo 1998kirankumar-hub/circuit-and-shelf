@@ -1,19 +1,54 @@
 {
-  "updatedAt": "2026-12-06T13:30:03.760Z",
+  "updatedAt": "2026-12-06T21:30:12.501Z",
   "items": [
     {
-      "title": "11 iOS features that will help you get the most out of your iPhone",
-      "url": "https://www.engadget.com/2330836/ios-features-get-most-out-of-iphone/",
+      "title": "How Google Maps uses AI to forecast traffic",
+      "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-06T13:15:00.000Z"
+      "publishedAt": "2026-12-06T21:15:00.000Z"
     },
     {
-      "title": "How to use portable solar panels to charge your laptop and other devices",
-      "url": "https://www.engadget.com/2333012/how-to-charge-laptop-devices-with-portable-solar-panels/",
+      "title": "The downsides of switching from Fitbit to Apple Watch",
+      "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-06T13:15:00.000Z"
+      "publishedAt": "2026-12-06T21:00:00.000Z"
+    },
+    {
+      "title": "Broadband speeds in 2001 vs 2026: How much faster are they 25 years later?",
+      "url": "https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T20:45:00.000Z"
+    },
+    {
+      "title": "How to clear the cache on Instagram",
+      "url": "https://www.engadget.com/2334032/how-to-clear-cache-instagram/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T20:30:00.000Z"
+    },
+    {
+      "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
+      "url": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T20:15:00.000Z"
+    },
+    {
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T17:29:12.000Z"
+    },
+    {
+      "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
+      "url": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-06T14:00:00.000Z"
     },
     {
       "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
@@ -28,27 +63,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-06T01:32:16.000Z"
-    },
-    {
-      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
-      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-06T01:30:00.000Z"
-    },
-    {
-      "title": "How long do solar batteries usually last?",
-      "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-06T01:00:00.000Z"
-    },
-    {
-      "title": "Common problems with Fitbit devices and how to fix them",
-      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-06T00:45:00.000Z"
     },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -70,20 +84,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-05T01:00:00.000Z"
-    },
-    {
-      "title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
-      "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/",
-      "source": "Xbox Wire",
-      "category": "Gaming",
-      "publishedAt": "2026-12-04T23:00:00.000Z"
-    },
-    {
-      "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
-      "url": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-04T22:55:00.000Z"
     }
   ]
 }
