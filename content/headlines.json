@@ -1,40 +1,47 @@
 {
-  "updatedAt": "2026-12-05T23:16:39.301Z",
+  "updatedAt": "2026-12-06T04:00:27.898Z",
   "items": [
     {
-      "title": "The pros and cons of overclocking your PC's GPU",
-      "url": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-05T23:00:00.000Z"
+      "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-06T01:32:16.000Z"
     },
     {
-      "title": "Here's where Samsung's One UI still has room to improve",
-      "url": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
+      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T22:30:00.000Z"
+      "publishedAt": "2026-12-06T01:30:00.000Z"
     },
     {
-      "title": "15 iMessage settings you might want to disable",
-      "url": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/",
+      "title": "How long do solar batteries usually last?",
+      "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T22:15:00.000Z"
+      "publishedAt": "2026-12-06T01:00:00.000Z"
     },
     {
-      "title": "External vs. internal antenna: Does it really matter which your router uses?",
-      "url": "https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison/",
+      "title": "Common problems with Fitbit devices and how to fix them",
+      "url": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T22:00:00.000Z"
+      "publishedAt": "2026-12-06T00:45:00.000Z"
     },
     {
-      "title": "Android 17 lets you customize your phone's lock screen to your heart's desire – here's how",
-      "url": "https://www.engadget.com/2332186/android-17-phone-lock-screen-customization-guide/",
+      "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+      "url": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-05T21:45:00.000Z"
+      "publishedAt": "2026-12-06T00:30:00.000Z"
+    },
+    {
+      "title": "10 fun tiny gadgets you've probably never heard of",
+      "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-06T00:15:00.000Z"
     },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
@@ -77,13 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-04T22:52:03.000Z"
-    },
-    {
-      "title": "Pixelated 128: An exhaustive look at Google’s Pixel Tag",
-      "url": "https://9to5google.com/2026/12/04/pixelated-128-an-exhaustive-look-at-googles-pixel-tag/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-04T22:30:00.000Z"
     }
   ]
 }
