@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T02:53:42.796Z",
+  "updatedAt": "2026-12-07T13:26:43.969Z",
   "items": [
+    {
+      "title": "Why your next set of tires might have Bluetooth",
+      "url": "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-07T12:30:00.000Z"
+    },
+    {
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-07T12:18:49.000Z"
+    },
     {
       "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
       "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
@@ -28,13 +42,6 @@
       "source": "Engadget",
       "category": "Technology",
       "publishedAt": "2026-12-07T00:30:00.000Z"
-    },
-    {
-      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
-      "url": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-07T00:15:00.000Z"
     },
     {
       "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
@@ -77,13 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-05T12:00:40.000Z"
-    },
-    {
-      "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
-      "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-05T01:00:00.000Z"
     }
   ]
 }
