@@ -1,40 +1,54 @@
 {
-  "updatedAt": "2026-12-13T07:35:08.020Z",
+  "updatedAt": "2026-12-13T23:09:44.890Z",
   "items": [
     {
-      "title": "The biggest issues with using OLED TVs as PC monitors",
-      "url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
+      "title": "What to consider when using a portable projector in your home theater",
+      "url": "https://www.engadget.com/2338827/portable-projector-home-theater-considerations/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-13T01:00:00.000Z"
+      "publishedAt": "2026-12-13T22:30:00.000Z"
     },
     {
-      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-      "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+      "title": "How to get better results from Claude",
+      "url": "https://www.engadget.com/2338825/how-get-better-results-claude/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-13T00:45:00.000Z"
+      "publishedAt": "2026-12-13T22:15:00.000Z"
     },
     {
-      "title": "How cold is too cold for lithium-ion batteries?",
-      "url": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
+      "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
+      "url": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-13T00:30:00.000Z"
+      "publishedAt": "2026-12-13T22:00:00.000Z"
     },
     {
-      "title": "8 iconic '90s and '00s phones every millennial remembers",
-      "url": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+      "title": "Is Amazon down or is it just your network? Here's how to check",
+      "url": "https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-13T00:15:00.000Z"
+      "publishedAt": "2026-12-13T21:45:00.000Z"
     },
     {
-      "title": "4 things you need to know before buying a drone",
-      "url": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
+      "title": "What to do if your Samsung Weather app is showing the wrong location",
+      "url": "https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-13T00:00:00.000Z"
+      "publishedAt": "2026-12-13T21:30:00.000Z"
+    },
+    {
+      "title": "How I’m setting up my Google Pixel to unplug for a week",
+      "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-13T14:00:00.000Z"
+    },
+    {
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-13T12:05:14.000Z"
     },
     {
       "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
@@ -70,20 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-12T12:11:14.000Z"
-    },
-    {
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-12T11:00:57.000Z"
-    },
-    {
-      "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
-      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
-      "source": "PlayStation Blog",
-      "category": "Gaming",
-      "publishedAt": "2026-12-12T04:08:37.000Z"
     }
   ]
 }
