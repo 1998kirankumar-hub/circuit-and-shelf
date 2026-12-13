@@ -1,40 +1,54 @@
 {
-  "updatedAt": "2026-12-12T18:13:40.121Z",
+  "updatedAt": "2026-12-13T07:35:08.020Z",
   "items": [
     {
-      "title": "People are buying fewer PCs, and AMD is actually happy about this",
-      "url": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
+      "title": "The biggest issues with using OLED TVs as PC monitors",
+      "url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-12T18:00:00.000Z"
+      "publishedAt": "2026-12-13T01:00:00.000Z"
     },
     {
-      "title": "Set up this custom Siri shortcut for peace of mind while driving",
-      "url": "https://www.engadget.com/2337952/siri-shortcut-for-driving-pulled-over-safety/",
+      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+      "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-12T17:45:00.000Z"
+      "publishedAt": "2026-12-13T00:45:00.000Z"
     },
     {
-      "title": "Buying AirPods as a Christmas gift? Here's how to pick the right model",
-      "url": "https://www.engadget.com/2344361/airpods-christmas-gift-buying-guide/",
+      "title": "How cold is too cold for lithium-ion batteries?",
+      "url": "https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-12T17:30:00.000Z"
+      "publishedAt": "2026-12-13T00:30:00.000Z"
     },
     {
-      "title": "10 popular gadgets and services that lost support in 2026",
-      "url": "https://www.engadget.com/2337717/popular-gadgets-services-lost-support-2026/",
+      "title": "8 iconic '90s and '00s phones every millennial remembers",
+      "url": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-12T17:15:00.000Z"
+      "publishedAt": "2026-12-13T00:15:00.000Z"
     },
     {
-      "title": "These settings can help stop your smart TV from spying on you",
-      "url": "https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/",
+      "title": "4 things you need to know before buying a drone",
+      "url": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-12T17:15:00.000Z"
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+      "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+      "source": "Xbox Wire",
+      "category": "Gaming",
+      "publishedAt": "2026-12-12T22:36:14.000Z"
+    },
+    {
+      "title": "Gemini Live redesign now lets you talk and type in real time",
+      "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-12T19:14:06.000Z"
     },
     {
       "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade",
@@ -70,20 +84,6 @@
       "source": "PlayStation Blog",
       "category": "Gaming",
       "publishedAt": "2026-12-12T04:08:37.000Z"
-    },
-    {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-11T22:44:19.000Z"
-    },
-    {
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-11T22:24:07.000Z"
     }
   ]
 }
