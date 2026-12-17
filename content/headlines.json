@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-16T22:38:17.818Z",
+  "updatedAt": "2026-12-17T02:50:09.774Z",
   "items": [
+    {
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T01:39:32.000Z"
+    },
+    {
+      "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+      "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+      "source": "Xbox Wire",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T00:30:00.000Z"
+    },
+    {
+      "title": "Muse can now create and edit longer videos",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-17T00:09:42.000Z"
+    },
+    {
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-16T23:23:50.000Z"
+    },
+    {
+      "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+      "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-16T22:58:59.000Z"
+    },
     {
       "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
       "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
@@ -49,41 +84,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-16T20:25:47.000Z"
-    },
-    {
-      "title": "Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa",
-      "url": "https://9to5google.com/2026/12/16/gemini-for-home-concise/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-16T20:12:00.000Z"
-    },
-    {
-      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
-      "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-16T19:49:56.000Z"
-    },
-    {
-      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T19:46:55.000Z"
-    },
-    {
-      "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
-      "url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T19:33:04.000Z"
-    },
-    {
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-16T18:47:34.000Z"
     }
   ]
 }
