@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T06:59:04.304Z",
+  "updatedAt": "2026-12-19T13:14:35.831Z",
   "items": [
+    {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T12:15:32.000Z"
+    },
+    {
+      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+      "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T10:10:37.000Z"
+    },
     {
       "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
       "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
@@ -70,20 +84,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-18T21:45:31.000Z"
-    },
-    {
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T21:06:44.000Z"
-    },
-    {
-      "title": "Why you shouldn't trust every CAPTCHA you see",
-      "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T21:00:00.000Z"
     }
   ]
 }
