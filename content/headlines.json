@@ -1,26 +1,47 @@
 {
-  "updatedAt": "2026-12-19T13:14:35.831Z",
+  "updatedAt": "2026-12-19T17:40:07.476Z",
   "items": [
+    {
+      "title": "10 fun gadgets under $50 that are actually useful",
+      "url": "https://www.engadget.com/2345018/gadgets-under-50-actually-useful/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T17:15:00.000Z"
+    },
+    {
+      "title": "Don't get rid of your old Amazon Echo, do this instead",
+      "url": "https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T17:15:00.000Z"
+    },
+    {
+      "title": "How to recover deleted texts on your iPhone or Android",
+      "url": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T17:00:00.000Z"
+    },
+    {
+      "title": "Is a numeric PIN or a lettered password more secure for your phone's lock screen?",
+      "url": "https://www.engadget.com/2345237/is-numeric-pin-or-lettered-password-more-secure/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T16:45:00.000Z"
+    },
+    {
+      "title": "Google released Gemini Decision 2 — here's what's new and better than before",
+      "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T16:30:00.000Z"
+    },
     {
       "title": "Trump aims to cement lax methane rules for oil and gas",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-19T12:15:32.000Z"
-    },
-    {
-      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
-      "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T10:10:37.000Z"
-    },
-    {
-      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T02:24:49.000Z"
     },
     {
       "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
@@ -35,13 +56,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-18T23:41:00.000Z"
-    },
-    {
-      "title": "6 tech gifts for the dad who has everything",
-      "url": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T23:36:58.000Z"
     },
     {
       "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -65,25 +79,11 @@
       "publishedAt": "2026-12-18T22:55:08.000Z"
     },
     {
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T22:49:55.000Z"
-    },
-    {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
       "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-18T21:59:31.000Z"
-    },
-    {
-      "title": "Pixelated 129: Gemini, now for your face",
-      "url": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-18T21:45:31.000Z"
     }
   ]
 }
