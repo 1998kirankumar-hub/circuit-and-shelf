@@ -1,40 +1,61 @@
 {
-  "updatedAt": "2026-12-20T19:20:04.541Z",
+  "updatedAt": "2026-12-20T22:51:51.563Z",
   "items": [
     {
-      "title": "Before you replace your Wi-Fi router, do this first",
-      "url": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-20T19:15:00.000Z"
+      "publishedAt": "2026-12-20T22:30:00.000Z"
     },
     {
-      "title": "How to hide your notification previews on Mac",
-      "url": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "publishedAt": "2026-12-20T22:00:00.000Z"
     },
     {
-      "title": "This common mistake could be eating gigabytes of your MacBook's storage",
-      "url": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-20T18:45:00.000Z"
+      "title": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+      "url": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-20T21:55:00.000Z"
     },
     {
-      "title": "3 ways to reduce cord clutter in your car",
-      "url": "https://www.engadget.com/2337875/car-cord-clutter-management-tips/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-20T18:30:00.000Z"
+      "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+      "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-20T21:28:48.000Z"
     },
     {
-      "title": "What are those white squares on top of traffic lights actually for?",
-      "url": "https://www.engadget.com/2345408/traffic-light-white-squares-purpose/",
+      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-20T21:10:00.000Z"
+    },
+    {
+      "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
       "source": "Engadget",
       "category": "Technology",
-      "publishedAt": "2026-12-20T18:15:00.000Z"
+      "publishedAt": "2026-12-20T21:00:00.000Z"
+    },
+    {
+      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T20:30:00.000Z"
+    },
+    {
+      "title": "5 signs you need to replace your home security camera",
+      "url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-20T20:00:00.000Z"
     },
     {
       "title": "Google appears to finally be updating its 5-year-old Nest Cam with 2K, more",
@@ -63,27 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-19T21:46:30.000Z"
-    },
-    {
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T12:15:32.000Z"
-    },
-    {
-      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-      "source": "Xbox Wire",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T01:42:00.000Z"
-    },
-    {
-      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-18T23:41:00.000Z"
     }
   ]
 }
