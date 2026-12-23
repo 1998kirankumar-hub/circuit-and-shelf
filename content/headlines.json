@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T01:45:56.389Z",
+  "updatedAt": "2026-12-23T07:54:15.120Z",
   "items": [
+    {
+      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+      "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T07:12:08.000Z"
+    },
     {
       "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
       "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
@@ -49,13 +56,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-22T23:14:44.000Z"
-    },
-    {
-      "title": "Why it's important to regularly clean your Fitbit",
-      "url": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T23:00:00.000Z"
     },
     {
       "title": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
