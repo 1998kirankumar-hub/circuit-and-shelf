@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-24T01:56:28.425Z",
+  "updatedAt": "2026-12-24T08:52:03.735Z",
   "items": [
+    {
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-24T07:53:55.000Z"
+    },
     {
       "title": "In Memoriam: Clint Eastwood",
       "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
@@ -77,13 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-23T17:50:51.000Z"
-    },
-    {
-      "title": "Which Android streaming box is the most similar to the Apple TV 4K?",
-      "url": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T17:45:00.000Z"
     }
   ]
 }
