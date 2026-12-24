@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T21:19:47.591Z",
+  "updatedAt": "2026-12-24T01:56:28.425Z",
   "items": [
+    {
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T23:10:59.000Z"
+    },
     {
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
@@ -77,13 +84,6 @@
       "source": "Engadget",
       "category": "Technology",
       "publishedAt": "2026-12-23T17:45:00.000Z"
-    },
-    {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T17:22:03.000Z"
     }
   ]
 }
