@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-24T21:34:54.803Z",
+  "updatedAt": "2026-12-25T01:51:53.306Z",
   "items": [
+    {
+      "title": "What new Google Messages features are rolling out [December 2026]",
+      "url": "https://9to5google.com/2026/12/24/new-google-messages-features/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-25T01:15:00.000Z"
+    },
+    {
+      "title": "Google Antigravity resets Gemini quota as holiday surprise",
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-25T00:28:54.000Z"
+    },
     {
       "title": "4 new Tesla models making their debut in 2027",
       "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
@@ -70,20 +84,6 @@
       "source": "Engadget",
       "category": "Technology",
       "publishedAt": "2026-12-24T13:55:27.000Z"
-    },
-    {
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T13:00:41.000Z"
-    },
-    {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T12:00:10.000Z"
     }
   ]
 }
