@@ -1,47 +1,61 @@
 {
-  "updatedAt": "2026-12-27T02:34:43.184Z",
+  "updatedAt": "2026-12-27T16:39:01.933Z",
   "items": [
+    {
+      "title": "What is NAS used for and is it worth having in your home?",
+      "url": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T16:30:00.000Z"
+    },
+    {
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T16:15:00.000Z"
+    },
+    {
+      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
+      "url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T16:00:00.000Z"
+    },
+    {
+      "title": "Why your phone's camera picks up the flicker of LED lights",
+      "url": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T15:45:00.000Z"
+    },
+    {
+      "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
+      "url": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T15:30:00.000Z"
+    },
+    {
+      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
+      "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-27T14:00:00.000Z"
+    },
+    {
+      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-27T12:00:00.000Z"
+    },
     {
       "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
       "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-27T02:05:00.000Z"
-    },
-    {
-      "title": "Don't waste your money by making the wrong PC upgrades",
-      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T01:30:00.000Z"
-    },
-    {
-      "title": "How to block apps from using mobile data on your Android phone",
-      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T01:00:00.000Z"
-    },
-    {
-      "title": "Stop using your cheap smart plugs — they could be a security risk",
-      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T00:30:00.000Z"
-    },
-    {
-      "title": "10 devices that can be powered by an Ethernet cable",
-      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T00:15:00.000Z"
-    },
-    {
-      "title": "Is it safe to leave LED lights on 24/7?",
-      "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T00:00:00.000Z"
     },
     {
       "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
@@ -56,20 +70,6 @@
       "source": "9to5Google",
       "category": "Phones & AI",
       "publishedAt": "2026-12-26T17:00:00.000Z"
-    },
-    {
-      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-25T16:30:00.000Z"
-    },
-    {
-      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-      "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-25T15:40:00.000Z"
     },
     {
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
