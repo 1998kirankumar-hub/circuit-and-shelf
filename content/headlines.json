@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-31T14:55:10.922Z",
+  "updatedAt": "2026-12-31T21:23:58.280Z",
   "items": [
+    {
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-31T21:00:00.000Z"
+    },
+    {
+      "title": "Honor confirms its wide foldable will debut at MWC 2027",
+      "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2026-12-31T19:09:24.000Z"
+    },
+    {
+      "title": "5 free diagnostic apps any PC owner can use",
+      "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-31T17:45:00.000Z"
+    },
+    {
+      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+      "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2026-12-31T15:45:00.000Z"
+    },
     {
       "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
       "url": "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/",
@@ -37,27 +65,6 @@
       "publishedAt": "2026-12-31T12:00:03.000Z"
     },
     {
-      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-      "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-31T11:38:47.000Z"
-    },
-    {
-      "title": "US lists which cybersecurity standards are most at risk from AI cracking",
-      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-31T10:42:58.000Z"
-    },
-    {
-      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-      "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-31T05:06:20.000Z"
-    },
-    {
       "title": "Gmail for Android gets big M3 Expressive settings redesign",
       "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
       "source": "9to5Google",
@@ -77,13 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2026-12-30T20:12:33.000Z"
-    },
-    {
-      "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
-      "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-30T19:29:33.000Z"
     }
   ]
 }
