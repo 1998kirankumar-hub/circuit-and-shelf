@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2027-01-01T17:46:53.066Z",
+  "updatedAt": "2027-01-01T22:55:26.099Z",
   "items": [
+    {
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2027-01-01T22:36:00.000Z"
+    },
+    {
+      "title": "Google botched the Pixel HiLight launch, but potential remains",
+      "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2027-01-01T20:00:00.000Z"
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2027-01-01T19:01:50.000Z"
+    },
     {
       "title": "Bacterial debris can reset cells' internal clocks",
       "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
@@ -58,32 +79,11 @@
       "publishedAt": "2027-01-01T13:00:00.000Z"
     },
     {
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2027-01-01T12:00:59.000Z"
-    },
-    {
       "title": "FCC grants second approval for an orbital AI data center",
       "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
       "source": "Engadget",
       "category": "Technology",
       "publishedAt": "2027-01-01T03:39:33.000Z"
-    },
-    {
-      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
-      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2026-12-31T21:00:00.000Z"
-    },
-    {
-      "title": "Honor confirms its wide foldable will debut at MWC 2027",
-      "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
-      "source": "9to5Google",
-      "category": "Phones & AI",
-      "publishedAt": "2026-12-31T19:09:24.000Z"
     }
   ]
 }
