@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2027-01-01T22:55:26.099Z",
+  "updatedAt": "2027-01-02T03:30:32.641Z",
   "items": [
+    {
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "source": "Engadget",
+      "category": "Technology",
+      "publishedAt": "2027-01-02T01:39:00.000Z"
+    },
+    {
+      "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+      "source": "9to5Google",
+      "category": "Phones & AI",
+      "publishedAt": "2027-01-01T23:13:16.000Z"
+    },
     {
       "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
       "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
@@ -70,20 +84,6 @@
       "source": "Ars Technica",
       "category": "Technology",
       "publishedAt": "2027-01-01T14:11:07.000Z"
-    },
-    {
-      "title": "Strange prehistoric squid was the chunkiest of its kind",
-      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2027-01-01T13:00:00.000Z"
-    },
-    {
-      "title": "FCC grants second approval for an orbital AI data center",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "source": "Engadget",
-      "category": "Technology",
-      "publishedAt": "2027-01-01T03:39:33.000Z"
     }
   ]
 }
